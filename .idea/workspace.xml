@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="b0fadb0b-c70b-4e1c-8958-46cf07cda7b8" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/Data/FederalistPapers/Federalist01.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/Data/FederalistPapers/Federalist02.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/Data/FederalistPapers/Federalist03.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/Data/FederalistPapers/Federalist04.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/Data/FederalistPapers/Federalist05.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/Data/FederalistPapers/Federalist06.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/Data/FederalistPapers/Federalist07.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/Data/FederalistPapers/Federalist08.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/Data/FederalistPapers/Federalist09.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/Data/FederalistPapers/Federalist10.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/Data/FederalistPapers/Federalist11.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/Data/FederalistPapers/Federalist12.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/Data/FederalistPapers/Federalist13.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/Data/FederalistPapers/Federalist14.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/Data/FederalistPapers/Federalist15.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/Data/FederalistPapers/Federalist16.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/Data/FederalistPapers/Federalist17.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/Data/FederalistPapers/Federalist18.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/Data/FederalistPapers/Federalist19.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/Data/FederalistPapers/Federalist20.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/Data/FederalistPapers/Federalist21.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/Data/FederalistPapers/Federalist22.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/Data/FederalistPapers/Federalist23.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/Data/FederalistPapers/Federalist24.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/Data/FederalistPapers/Federalist25.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/Data/FederalistPapers/Federalist26.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/Data/FederalistPapers/Federalist27.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/Data/FederalistPapers/Federalist28.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/Data/FederalistPapers/Federalist29.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/Data/FederalistPapers/Federalist30.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/Data/FederalistPapers/Federalist31.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/Data/FederalistPapers/Federalist32.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/Data/FederalistPapers/Federalist33.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/Data/FederalistPapers/Federalist34.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/Data/FederalistPapers/Federalist35.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/Data/FederalistPapers/Federalist36.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/Data/FederalistPapers/Federalist37.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/Data/FederalistPapers/Federalist38.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/Data/FederalistPapers/Federalist39.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/Data/FederalistPapers/Federalist40.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/Data/FederalistPapers/Federalist41.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/Data/FederalistPapers/Federalist42.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/Data/FederalistPapers/Federalist43.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/Data/FederalistPapers/Federalist44.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/Data/FederalistPapers/Federalist45.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/Data/FederalistPapers/Federalist46.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/Data/FederalistPapers/Federalist47.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/Data/FederalistPapers/Federalist48.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/Data/FederalistPapers/Federalist49.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/Data/FederalistPapers/Federalist50.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/Data/FederalistPapers/Federalist51.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/Data/FederalistPapers/Federalist52.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/Data/FederalistPapers/Federalist53.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/Data/FederalistPapers/Federalist54.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/Data/FederalistPapers/Federalist55.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/Data/FederalistPapers/Federalist56.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/Data/FederalistPapers/Federalist57.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/Data/FederalistPapers/Federalist58.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/Data/FederalistPapers/Federalist59.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/Data/FederalistPapers/Federalist60.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/Data/FederalistPapers/Federalist61.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/Data/FederalistPapers/Federalist62.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/Data/FederalistPapers/Federalist63.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/Data/FederalistPapers/Federalist64.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/Data/FederalistPapers/Federalist65.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/Data/FederalistPapers/Federalist66.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/Data/FederalistPapers/Federalist67.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/Data/FederalistPapers/Federalist68.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/Data/FederalistPapers/Federalist69.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/Data/FederalistPapers/Federalist70.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/Data/FederalistPapers/Federalist70a.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/Data/FederalistPapers/Federalist71.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/Data/FederalistPapers/Federalist72.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/Data/FederalistPapers/Federalist73.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/Data/FederalistPapers/Federalist74.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/Data/FederalistPapers/Federalist75.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/Data/FederalistPapers/Federalist76.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/Data/FederalistPapers/Federalist77.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/Data/FederalistPapers/Federalist78.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/Data/FederalistPapers/Federalist79.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/Data/FederalistPapers/Federalist80.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/Data/FederalistPapers/Federalist81.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/Data/FederalistPapers/Federalist82.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/Data/FederalistPapers/Federalist83.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/Data/FederalistPapers/Federalist84.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/Data/FederalistPapers/Federalist85.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/edu/umn/d/cs2511/F24_2511_SimpleIR/Document.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/edu/umn/d/cs2511/F24_2511_SimpleIR/DocumentSet.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/edu/umn/d/cs2511/F24_2511_SimpleIR/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/edu/umn/d/cs2511/F24_2511_SimpleIR/WordInformation.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="MarkdownSettingsMigration">
+    <option name="stateVersion" value="1" />
+  </component>
+  <component name="MavenImportPreferences">
+    <option name="importingSettings">
+      <MavenImportingSettings>
+        <option name="workspaceImportEnabled" value="true" />
+      </MavenImportingSettings>
+    </option>
+  </component>
+  <component name="ProjectId" id="2pofb5a6sKZ09uvCqZVzex5zzXz" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "RunOnceActivity.OpenProjectViewOnStart": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "last_opened_file_path": "C:/Users/rmaclin/IdeaProjects/F24_2511_SimpleIR/src/main/java/edu/umn/d/cs2511/F24_2511_SimpleIR"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\rmaclin\IdeaProjects\F24_2511_SimpleIR\src\main\java\edu\umn\d\cs2511\F24_2511_SimpleIR" />
+      <recent name="C:\Users\rmaclin\IdeaProjects\F24_2511_SimpleIR\src\main" />
+    </key>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="b0fadb0b-c70b-4e1c-8958-46cf07cda7b8" name="Changes" comment="" />
+      <created>1733437416697</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1733437416697</updated>
+    </task>
+    <servers />
+  </component>
+</project>
