@@ -174,6 +174,7 @@ public class DocumentSet {
             System.out.println(documents.get(currIndexes[z]).getDocumentFileName() + ": " + currTop.get(currIndexes[z]));
         }
     }
+    //runs a calculation for TF-IDF searching in order to find the relevance of the document to the searched words. 
     private double Calculations(ArrayList<Integer> count, int totalCount, ArrayList<Document> totalDocs, ArrayList<Integer> totalDocsUsedWord) {
         double finalCalc = 0.0;
         double currRatio, currLog;
@@ -191,7 +192,7 @@ public class DocumentSet {
         System.out.println(finalCalc);
         return finalCalc;
     }
-
+//searches through the current top number of documents and replaces them so that the order is correct
     private void topDocFinder(double calculation, int currDocument, int K, int[] currIndexes) {
         int nextDoc = 0;
         double nextCalc = 0;
