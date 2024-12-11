@@ -23,6 +23,8 @@ public class DocumentSet {
     // An ArrayList of Document objects, one for each file read
     private ArrayList<Document> documents;
 
+    private HashMap<Integer, Double> currTop = new HashMap<>();
+
     // Java to get the list of non-directory files in a directory
     private Set<String> getDirectoryFileNames(String dir) throws IOException {
         Set<String> fileSet = new HashSet<>();
@@ -110,9 +112,63 @@ public class DocumentSet {
     public void showKMostRelevantDocuments(ArrayList<Integer> searchWords, ArrayList<String> searchWordStrings, int K) {
         // THIS IS WHERE YOUR CODE GOES
         System.out.println("For each of the documents:");
+        ArrayList<Integer>currIndexes = new ArrayList<>();
+
+        double currCalc;
+        int[] indexes = {0,0,0};
+        ArrayList<Integer> currTopNumbers = new ArrayList<>();
+        int currDoc = 0;
         for (Document d: documents) {
+            int count = 0;
+            int totalWords = 0;
             System.out.println("  " + d.getDocumentFileName());
+
+            for(Integer i: searchWords) {
+                for(Integer j: d.getWordIndices()) {
+                    if (i.equals(j)) {
+                        count++;
+                    }
+                    totalWords++;
+                }
+            }
+            currCalc = Calculations(count, totalWords);
+            topDocFinder(currCalc, currDoc, K, currIndexes);
+
+            currDoc++;
         }
-        System.out.println("Calculate the TF-IDF and show the top " + K + " by TF-IDF");
+        System.out.println(" the top " + K + " by TF-IDF are: ");
+        for(int z = 0; z < K; z++) {
+            System.out.println(documents.get(currIndexes.get(z)) + ": " + currTop.get(currIndexes.get(z)));
+        }
+    }
+    private double Calculations(int count, int totalCount) {return (double) count / totalCount;}
+
+    private void topDocFinder(double calculation, int currDocument, int K, ArrayList<Integer> currIndexes) {
+        int nextDoc = 0;
+        double nextCalc = 0;
+        boolean replace = false;
+        if(currTop.size() < K) {
+            currTop.put(currDocument, calculation);
+            currIndexes.add(currDocument);
+
+        }
+        else{
+            for(int i = 0; i > K; i++) {
+                if(currTop.get(currIndexes.get(i)) > calculation) {
+                    nextDoc = currIndexes.get(i);
+                    nextCalc = currTop.get(currIndexes.get(i));
+                    currTop.remove(currIndexes.get(i));
+                    currTop.put(currDocument,calculation);
+                    currIndexes.add(i, currDocument);
+                    replace = true;
+                }
+            }
+            if(replace) {
+                topDocFinder(nextCalc, nextDoc, K, currIndexes);
+            }
+
+        }
+
     }
 }
+

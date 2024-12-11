@@ -7,7 +7,7 @@ import java.util.Scanner;
 public class Main {
     public static void main(String[] args) {
         // Directory containing the files used in this test
-        String dirName = "C:\\Users\\rmaclin\\IdeaProjects\\2511SimpleIR\\src\\main\\Data\\FederalistPapers\\"; // Replace with your file's name
+        String dirName = "C:\\Users\\funba\\JavaProjects\\finalProject\\F24_2511_SimpleIR\\src\\main\\Data\\FederalistPapers\\"; // Replace with your file's name
         // docs represents the set of documents read from the directory above
         DocumentSet docs = new DocumentSet(dirName);
 
