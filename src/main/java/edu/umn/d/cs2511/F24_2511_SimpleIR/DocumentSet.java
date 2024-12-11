@@ -155,7 +155,9 @@ public class DocumentSet {
                     if (i.equals(j)) {
                         count++;
                     }
-                    totalWords++;
+                    if(i.equals(searchWords.get(0))) {
+                        totalWords++;
+                    }
                 }
                 currCount.add(count);
                 count = 0;
@@ -165,6 +167,7 @@ public class DocumentSet {
 
             currDoc++;
             currCount.clear();
+
         }
         System.out.println(" the top " + K + " by TF-IDF are: ");
         for(int z = 0; z < K; z++) {
@@ -178,7 +181,7 @@ public class DocumentSet {
         ArrayList<Double> logCalculations = new ArrayList<>();
         int counter = 0;
         for(int c: count) {
-            System.out.println(totalDocsUsedWord.get(counter));
+
             currRatio = (double) c / totalCount;
             currLog = Math.log(((double) totalDocs.size() / totalDocsUsedWord.get(counter))) / Math.log(2.0);
             finalCalc += currRatio * currLog;
